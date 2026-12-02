@@ -25,21 +25,28 @@ The project will be represented through an accessible responsive website, that c
 ---
 
 ## Project Objectives
-- [Objective 1]  
-- [Objective 2]  
-- [Objective 3]  
-- [Objective 4]  
+- Simplify understanding of household maintenance problems.
+- Help users make informed repair decisions. 
+- Provide DIY guidance for simple problems.
+- Make finding and choosing reliable technicians easier.
+- Improve trust and transparency in home repair services.
 
 ---
 
 ##  Project Scope
-- [Scope item 1]  
-- [Scope item 2]  
-- [Scope item 3]  
-- [Scope item 4]  
-- [Scope item 5]  
+- User research and competitor analysis.
+- User personas, empathy maps, and journey maps.
+- Information architecture and user flows. 
+- Mid-fidelity wireframes.
+- UI design and design system.
+- Responsive website design.
+- Interactive Figma prototyping.
+- Usability testing and design improvements.
 
->  **Final Deliverable:** [Describe the final output of the project]
+>  **Final Deliverable:**
+> A complete UI/UX design for the Fix It web platform, including responsive website screens, a consistent design system, and an interactive Figma prototype. The final deliverable demonstrates the user journey from identifying a home maintenance problem to exploring DIY solutions and finding and booking suitable technicians. It also includes improvements made based on usability testing and user feedback.
+
+Note: The deliverable is a design prototype, not a developed or deployed website.
 
 ---
 
